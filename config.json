@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routereync",
+        "uuid": 18311424,
+        "checksum": "319wyr"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
